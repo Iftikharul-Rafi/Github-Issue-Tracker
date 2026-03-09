@@ -166,3 +166,35 @@ function searchIssue() {
         })
 
 }
+
+function openModal(issue) {
+
+    document.getElementById("modal").style.display = "flex"
+
+    document.getElementById("modal-title").innerText = issue.title
+
+    let statusText = issue.status === "closed" ? "Closed" : "Opened";
+
+    document.getElementById("modal-status").innerText = statusText;
+
+    document.getElementById("modal-desc").innerText = issue.description
+
+    document.getElementById("modal-author").innerText = issue.author
+
+    document.getElementById("modal-priority").innerText = issue.priority
+
+    let date = new Date(issue.createdAt).toLocaleDateString()
+
+    document.getElementById("modal-date").innerText = date
+
+    let assignee = issue.assignee ? issue.assignee : "Unassigned";
+
+    document.getElementById("modal-assignee").innerText = assignee;
+
+}
+
+function closeModal() {
+
+    document.getElementById("modal").style.display = "none"
+
+}
