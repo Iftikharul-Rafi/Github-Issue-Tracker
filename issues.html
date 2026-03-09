@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="style.css">
+
+    <head>
+
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link
+            href="https://fonts.googleapis.com/css2?family=Geist:wght@100..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap"
+            rel="stylesheet">
+
+    </head>
+
+    <link rel="icon" type="" href="assets/github-logo.png">
+
+    <title>Issues</title>
+</head>
+
+<body>
+
+    <div class="navbar">
+
+        <div class="nav-left">
+
+            <img src="assets/github-logo.png" alt="">
+
+            <h2>GitHub Issues Tracker</h2>
+
+        </div>
+
+
+
+        <div class="nav-right">
+
+            <input type="text" id="search" placeholder="Search issues...">
+
+            <button class="new-btn">+ New Issue</button>
+
+        </div>
+
+    </div>
+
+    <div class="section">
+
+        <div class="tabs">
+
+            <button class="tab active" onclick="showAll(this)">All</button>
+
+            <button class="tab" onclick="showOpen(this)">Open</button>
+
+            <button class="tab" onclick="showClosed(this)">Closed</button>
+
+        </div>
+
+        <div class="issues-header">
+
+            <div class="issues-left">
+
+                <div class="logo-box">
+                    <img src="assets/Aperture.png" alt="">
+                </div>
+
+                <div class="issues-text">
+                    <h2 id="count">0 Issues</h2>
+                    <p>Track and manage your project issues</p>
+                </div>
+
+            </div>
+
+            <div class="status-legend">
+                <span class="dot open-dot"></span> Open
+                <span class="dot closed-dot"></span> Closed
+            </div>
+
+        </div>
+
+
+
+        <h3 id="count"></h3>
+
+        <div id="issues-container"></div>
+
+
+        <!-- Modal -->
+
+        <div id="modal" class="modal">
+
+            <div class="modal-content">
+
+                <h2 id="modal-title"></h2>
+
+                <div class="modal-meta">
+                    <span id="modal-status"></span>
+                    <span>Opened by <b id="modal-author"></b></span>
+                    <span id="modal-date"></span>
+                </div>
+
+                <div class="modal-tags">
+
+                    <span class="tag bug">
+                        <img src="assets/BugDroid.png" alt="">
+                        BUG
+                    </span>
+
+                    <span class="tag help">
+                        <img src="assets/Lifebuoy.png" alt="">
+                        HELP WANTED
+                    </span>
+
+                </div>
+
+                <p id="modal-desc"></p>
+
+                <div class="modal-info">
+
+                    <div>
+                        <p class="label">Assignee:</p>
+                        <p>Assignee: <span id="modal-assignee"></span></p>
+                    </div>
+
+                    <div>
+                        <p class="label">Priority:</p>
+                        <span id="modal-priority" class="priority"></span>
+                    </div>
+
+                </div>
+
+                <div class="modal-footer">
+                    <button onclick="closeModal()">Close</button>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
