@@ -11,6 +11,7 @@ function login() {
 
 }
 
+
 let allIssues = []
 
 function loadIssues() {
@@ -109,7 +110,6 @@ ${statusIcon}
     })
 
 }
-
 
 function setActive(button) {
 
