@@ -1,11 +1,65 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <head>
+
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link
+            href="https://fonts.googleapis.com/css2?family=Geist:wght@100..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap"
+            rel="stylesheet">
+
+    </head>
+
+    <link rel="icon" type="" href="assets/github-logo.png">
+
+    <title>Log In</title>
 </head>
-<body>
-    
+
+<body class="login-body">
+
+    <div class="login-container">
+
+        <div class="login-logo">
+            <img src="assets/github-logo.png" alt="logo">
+        </div>
+
+        <h2>GitHub Issues Tracker</h2>
+        <p class="subtitle">Sign in to manage your issues</p>
+
+        <div class="form-group">
+            <label>Username</label>
+            <input type="text" id="username" placeholder="Enter Username">
+            <p class="hint">Default: admin</p>
+        </div>
+
+        <div class="form-group">
+            <label>Password</label>
+            <input type="password" id="password" placeholder="Enter Password">
+            <p class="hint">Default: admin123</p>
+        </div>
+
+        <button class="login-btn" onclick="login()">Sign In</button>
+
+        <div class="divider">
+            <span>OR</span>
+        </div>
+
+        <div class="demo-box">
+            <p>Demo Credentials:</p>
+            <p><b>Username:</b> admin</p>
+            <p><b>Password:</b> admin123</p>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
 </body>
+
 </html>
