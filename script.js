@@ -109,3 +109,60 @@ ${statusIcon}
     })
 
 }
+
+
+function setActive(button) {
+
+    let tabs = document.querySelectorAll(".tab")
+
+    tabs.forEach(tab => {
+        tab.classList.remove("active")
+    })
+
+    button.classList.add("active")
+
+}
+
+function showAll(button) {
+
+    setActive(button)
+
+    displayIssues(allIssues)
+
+}
+
+function showOpen(button) {
+
+    setActive(button)
+
+    let open = allIssues.filter(i => i.status.toLowerCase() == "open")
+
+    displayIssues(open)
+
+}
+
+function showClosed(button) {
+
+    setActive(button)
+
+    let closed = allIssues.filter(i => i.status.toLowerCase() == "closed")
+
+    displayIssues(closed)
+
+}
+
+function searchIssue() {
+
+    let text = document.getElementById("search").value
+
+    fetch("https://phi-lab-server.vercel.app/api/v1/lab/issues/search?q=" + text)
+
+        .then(res => res.json())
+
+        .then(data => {
+
+            displayIssues(data.data)
+
+        })
+
+}
